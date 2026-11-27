@@ -1,0 +1,9 @@
+Package: com.podpod123.yelpx
+Name: YelpX
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: A small tweak to restore functionality to various components of old Yelp. Currently WIP, only tested on 7.5.0, which requires iOS 6.0.
+Maintainer: Pod <pod@podpod123.com>
+Author: Pod <pod@podpod123.com>
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 5.0)
